@@ -1,0 +1,60 @@
+# Branding a new kafkade app
+
+The steps and lessons from brega, toku, fond, and ldgr. Every round of those four is
+archived in [`explorations/`](../explorations/).
+
+## 1. Product truth first
+
+- Write or update the app's `PRODUCT.md`: users, purpose, positioning, and brand
+  commitments (lowercase name, the family rules in [app-system.md](app-system.md)).
+- Confirm what the mark should carry (the name's meaning, the product's core idea, or
+  neither) before drawing anything. For fond, not settling this cost five rounds.
+- Pick candidate colours from the [registry](colour-registry.md).
+
+## 2. Concept round
+
+- **10–20 options, drawn as exact SVG on the 1024 grid.** Image models drift off the
+  rules (stroke weights, dot size, cartoonish finish); hand-drawn SVG keeps the
+  comparison fair and goes straight into the final build.
+- Show every option **beside the siblings** and at **60, 29, and 16 px**.
+- Mark weak options honestly and say what they read as.
+- Spread the ideas across several families (objects, notation, typography, the
+  product's mechanism) instead of variations of one.
+
+## 3. Pitfalls seen so far
+
+| Pitfall | Seen in |
+| --- | --- |
+| Literal concepts turn into diagrams | fond's "browned bits in a pan" round |
+| A circle with a diagonal handle reads as a magnifying glass | fond's skillets, spoons |
+| Ember vanishes on mid-tone tiles | toku teal, fond olive (1.0 : 1) |
+| Marks read as other icons at 16 px | remote (toku tategaki), plunger, bird, dynamite, slider |
+| Decorative cultural references feel touristy | brega's Latin round |
+| Tilted perspective breaks the perfect-circle dot | fond's tilted pan |
+| Detailed illustrative scenes are too busy for an icon | fond round 6 |
+
+## 4. Refine
+
+- Lock the shape on one neutral colour, then try colours with the same geometry.
+- Check glyph contrast (about 6 : 1) and the dot rule with `tools/contrast.py`.
+- Decide the dark and tinted appearances.
+
+## 5. Build
+
+- Copy an existing app's `brand/` folder, replace the glyph function, colours, and copy
+  in `build.py`, and run it (see the app's "Regenerating" section).
+- Export PNGs: 1024 px light, dark, and tinted app icons (no alpha) and the
+  1280 × 640 social banner.
+- Check that two runs of `build.py` produce identical files.
+- Link the app's guidelines to this repo and add the app to [app-system.md](app-system.md)
+  and the registry.
+
+## 6. Roll out
+
+- **App repo:** issues for the app icon and accent colour, display name, and
+  onboarding; README lockup; social preview uploaded in repository settings (no API).
+- **kafkade/app-sites:** a milestone and issues for the app's site.
+- **kafkade/github-infra:** the app's labels, and `homepage_url` once the site is live.
+  A new repository created by OpenTofu needs apply, then
+  `scripts/bootstrap.sh --repo <name>` (GitHub pre-creates default labels), then apply
+  again.
