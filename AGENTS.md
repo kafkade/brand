@@ -47,14 +47,14 @@ When an app's icon changes, refresh its copy in `assets/apps/` so the README mat
 1. **App names are all lowercase everywhere** — wordmarks, display names, headings,
    tables, and prose, including at the start of a sentence — unless an app's
    guidelines say otherwise. The endorsement line is **by kafkade**.
-2. **One colour per app.** `docs/colour-registry.md` and `REGISTRY` in
-   `tools/contrast.py` must stay in sync. When assigning a colour, update both, rerun
-   the tool, paste the measured ratios into the registry table, and remove the colour
-   from the candidates list. Never reuse another app's tile colour.
+2. **One colour per app.** `docs/colour-registry.md` and `REGISTRY` and `CANDIDATES`
+   in `tools/contrast.py` must stay in sync. When assigning a colour, add it to
+   `REGISTRY`, remove it from `CANDIDATES` if listed, add the app to the Assigned table,
+   rerun the tool, and paste both generated tables into the registry. Never reuse another app's tile colour.
 3. **Measured, not estimated.** Contrast figures in `docs/colour-registry.md` come
    from `python3 tools/contrast.py`, and `python3 tools/contrast.py --check` (run in CI)
-   fails if its Assigned table, measured table, or candidate ratios disagree with
-   `REGISTRY`. The thresholds in `docs/app-system.md` (about 6 : 1, under about
+   fails if its Assigned table, measured table, or candidates table disagree with
+   `REGISTRY` and `CANDIDATES`. The thresholds in `docs/app-system.md` (about 6 : 1, under about
    2.5 : 1) are policy, not measurements; change them deliberately.
 4. **The ember dot rules are fixed**: ember `#AF3029` on light grounds, bright ember
    `#D14D41` on dark ones; where the dot is under about 2.5 : 1 on the tile it sits on
@@ -107,7 +107,7 @@ pip install . && python3 -m unittest discover tests   # kafkade_brand golden out
 Also useful:
 
 ```sh
-python3 tools/contrast.py                 # print the measured registry table
+python3 tools/contrast.py                 # print the measured and candidate tables
 python3 tools/contrast.py "#RRGGBB"       # check a proposed tile colour
 ```
 

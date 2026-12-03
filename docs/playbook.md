@@ -9,7 +9,7 @@ archived in [`explorations/`](../explorations/).
   commitments (lowercase name, the family rules in [app-system.md](app-system.md)).
 - Confirm what the mark should carry (the name's meaning, the product's core idea, or
   neither) before drawing anything. For fond, not settling this cost five rounds.
-- Pick candidate colours from the [registry](colour-registry.md).
+- Shortlist colours from the [registry](colour-registry.md)'s candidates.
 
 ## 2. Concept round
 
@@ -51,8 +51,10 @@ archived in [`explorations/`](../explorations/).
 - Export PNGs: 1024 px light, dark, and tinted app icons (no alpha) and the
   1280 × 640 social banner.
 - Check that two runs of `build.py` produce identical files.
-- Link the app's guidelines to this repo and add the app to [app-system.md](app-system.md)
-  and the registry.
+- Link the app's guidelines to this repo, and its Colour section to the
+  [colour registry](colour-registry.md) page, quoting figures from `tools/contrast.py`.
+  Register the colour as the [registry](colour-registry.md) describes, and add the app to
+  [app-system.md](app-system.md) and the registry's list of app guidelines.
 
 ## 6. Roll out
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Contrast checks for kafkade app colours (WCAG 2.x relative luminance). No dependencies.
 
-    python3 tools/contrast.py                 # the registry table
+    python3 tools/contrast.py                 # the registry and candidate tables
     python3 tools/contrast.py "#5E409D"       # check a proposed tile colour
     python3 tools/contrast.py --check         # fail if docs/colour-registry.md has drifted
 """
@@ -9,16 +9,30 @@ import re
 import sys
 from pathlib import Path
 
-PAPER, EMBER, EMBER_DARK, NIGHT = "#FFFCF0", "#AF3029", "#D14D41", "#1C1B1A"
+PAPER, EMBER, EMBER_DARK, NIGHT, INK = "#FFFCF0", "#AF3029", "#D14D41", "#1C1B1A", "#282726"
 
 # app: (tile, glyph on tile, dot colour on tile, dark-mode glyph on night)
 REGISTRY = {
-    "brega": ("#D0A215", "#282726", EMBER, "#D0A215"),
+    "brega": ("#D0A215", INK, EMBER, "#D0A215"),
     "toku": ("#1C6C66", PAPER, EMBER, "#3AA99F"),
     "fond": ("#536907", PAPER, EMBER, "#879A39"),
     "ldgr": ("#163B66", PAPER, EMBER_DARK, "#66A0C8"),
     "rook": ("#205EA6", PAPER, EMBER, "#92BFDB"),
 }
+
+# Flexoki colours not yet assigned: name, hex, note. Available means unassigned, not
+# approved; the note says what to watch, and "{ink}" is replaced by the measured ink-glyph
+# ratio. Assigning one moves it to REGISTRY.
+CANDIDATES = [
+    ("Purple", "#5E409D", "Clearest hue gap from ember"),
+    ("Magenta", "#A02F6F", "Close in hue to ember, so the dot loses emphasis"),
+    ("Deep orange", "#9D4310", "Close in hue to ember; paper glyph just passes"),
+    ("Orange", "#BC5215", "Too light for a paper glyph, and ink is {ink} : 1; use a deeper shade with paper"),
+]
+CANDIDATE_HEADER = [
+    "| Colour | Hex | Paper glyph on tile | Ember dot on tile | Status | Note |",
+    "| --- | --- | --- | --- | --- | --- |",
+]
 
 
 def luminance(hex_colour):
@@ -51,10 +65,19 @@ def table_rows():
     return rows
 
 
+def candidate_rows():
+    taken = {t.upper() for t, *_ in REGISTRY.values()}
+    return [f"| {name} | `{hex_}` | {ratio(PAPER, hex_):.1f} : 1 | {ratio(EMBER, hex_):.1f} : 1 | "
+            f"{'assigned' if hex_.upper() in taken else 'available'} | {note.format(ink=f'{ratio(INK, hex_):.1f}')} |"
+            for name, hex_, note in CANDIDATES]
+
+
 def table():
     print("| App | Tile | Glyph on tile | Dot on tile | Dark glyph on night |")
     print("| --- | --- | --- | --- | --- |")
     print("\n".join(table_rows()))
+    print()
+    print("\n".join(CANDIDATE_HEADER + candidate_rows()))
 
 
 def section(text, heading):
@@ -65,16 +88,41 @@ def section(text, heading):
     return match.group(1).splitlines()
 
 
-def body_rows(lines):
-    """Data rows of every table in `lines` (header and separator rows dropped)."""
+def unfenced(text):
+    """The text with fenced code blocks blanked, so headings and tables inside them don't count."""
+    out, fence = [], None
+    for line in text.split("\n"):
+        marker = re.match(r" {0,3}(`{3,}|~{3,})", line)
+        # CommonMark: a backtick fence's info string can't contain a backtick (that's an
+        # inline code span), and a closing fence is followed only by spaces or tabs.
+        if fence is None and marker and not (marker.group(1)[0] == "`" and "`" in line[marker.end():]):
+            fence = marker.group(1)
+            out.append("")
+        elif fence is not None:
+            if (marker and marker.group(1)[0] == fence[0] and len(marker.group(1)) >= len(fence)
+                    and not line[marker.end():].strip(" \t")):
+                fence = None
+            out.append("")
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
+def whole_tables(lines):
+    """Every table in `lines`, header and separator included."""
     tables, current = [], []
     for line in lines + [""]:
         if line.startswith("|"):
             current.append(line)
         elif current:
-            tables.append(current[2:])
+            tables.append(current)
             current = []
     return tables
+
+
+def body_rows(lines):
+    """Data rows of every table in `lines` (header and separator rows dropped)."""
+    return [t[2:] for t in whole_tables(lines)]
 
 
 def hexes(text):
@@ -82,7 +130,7 @@ def hexes(text):
 
 
 def check_docs(path):
-    text = Path(path).read_text(encoding="utf-8")
+    text = unfenced(Path(path).read_text(encoding="utf-8"))
     errors = []
 
     tiles = [t.upper() for t, *_ in REGISTRY.values()]
@@ -122,24 +170,20 @@ def check_docs(path):
         errors += [f"  - {r}" for r in measured if r not in want_rows]
         errors += [f"  + {r}" for r in want_rows if r not in measured]
 
-    # Candidates: not assigned, and the bracketed paper-glyph ratio is current.
-    for line in section(text, "Candidates for the next app"):
-        if not line.startswith("- "):
-            continue
-        colours = hexes(line)
-        if len(colours) != 1:
-            errors.append(f"Candidate line needs exactly one colour: {line!r}")
-            continue
-        colour = colours[0]
-        if colour in tiles:
-            errors.append(f"Candidate {colour} is already an assigned tile")
-        match = re.search(r"`#[0-9A-Fa-f]{6}` \((\d+\.\d) : 1", line)
-        if not match:
-            errors.append(f"Candidate {colour}: write its paper-glyph ratio as `(N.N : 1`")
-            continue
-        actual = f"{ratio(PAPER, colour):.1f}"
-        if match.group(1) != actual:
-            errors.append(f"Candidate {colour}: doc says {match.group(1)} : 1, measured {actual} : 1")
+    # Candidates: CANDIDATES is the source; the doc's table must be exactly the generated one.
+    hexes_ = [h.upper() for _, h, _ in CANDIDATES]
+    if len(set(hexes_)) != len(hexes_):
+        errors.append("CANDIDATES: a colour is listed twice")
+    for h in sorted(set(hexes_) & set(tiles)):
+        errors.append(f"CANDIDATES: {h} is already an assigned tile; remove it from CANDIDATES")
+    found = whole_tables(section(text, "Candidates for the next app"))
+    want = CANDIDATE_HEADER + candidate_rows()
+    if len(found) != 1:
+        errors.append(f"Candidates: expected one table, found {len(found)}")
+    elif found[0] != want:
+        errors.append("Candidates table differs from `python3 tools/contrast.py`:")
+        errors += [f"  - {r}" for r in found[0] if r not in want]
+        errors += [f"  + {r}" for r in want if r not in found[0]]
 
     for e in errors:
         print(e)
