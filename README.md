@@ -23,6 +23,7 @@ app.
 | [explorations/](explorations/) | Every concept round for each app, with what was kept and why |
 | [fonts/](fonts/) | Canonical Space Grotesk and IBM Plex files with their OFL licences |
 | [tools/contrast.py](tools/contrast.py) | Contrast checks for the registry and for proposed colours (no dependencies) |
+| [tools/check.py](tools/check.py) | CI checks for links, SVGs, file sizes, and font licences |
 | `assets/apps/` | Each app's current icon (copied from its repo, for this page) |
 
 Each app keeps its own `brand/` folder (mark, generator, assets) in its repository. The
