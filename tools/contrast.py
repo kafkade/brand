@@ -3,8 +3,11 @@
 
     python3 tools/contrast.py                 # the registry table
     python3 tools/contrast.py "#5E409D"       # check a proposed tile colour
+    python3 tools/contrast.py --check         # fail if docs/colour-registry.md has drifted
 """
+import re
 import sys
+from pathlib import Path
 
 PAPER, EMBER, EMBER_DARK, NIGHT = "#FFFCF0", "#AF3029", "#D14D41", "#1C1B1A"
 
@@ -38,17 +41,116 @@ def check(tile):
         print(f"  TAKEN by {taken[0]}")
 
 
-def table():
-    print("| App | Tile | Glyph on tile | Dot on tile | Dark glyph on night |")
-    print("| --- | --- | --- | --- | --- |")
+def table_rows():
+    rows = []
     for app, (tile, glyph, dot, dark) in REGISTRY.items():
         r = ratio(dot, tile)
         note = " (dot sits on paper)" if r < 2.5 else ""
-        print(f"| {app} | `{tile}` | {ratio(glyph, tile):.1f} : 1 | {r:.1f} : 1{note} | {ratio(dark, NIGHT):.1f} : 1 |")
+        rows.append(f"| {app} | `{tile}` | {ratio(glyph, tile):.1f} : 1 | {r:.1f} : 1{note} | {ratio(dark, NIGHT):.1f} : 1 |")
+    return rows
+
+
+def table():
+    print("| App | Tile | Glyph on tile | Dot on tile | Dark glyph on night |")
+    print("| --- | --- | --- | --- | --- |")
+    print("\n".join(table_rows()))
+
+
+def section(text, heading):
+    """Lines of a `## heading` section, up to the next `## `."""
+    match = re.search(rf"^## {re.escape(heading)}\n(.*?)(?=^## |\Z)", text, re.M | re.S)
+    if not match:
+        raise SystemExit(f"colour-registry.md: missing section '## {heading}'")
+    return match.group(1).splitlines()
+
+
+def body_rows(lines):
+    """Data rows of every table in `lines` (header and separator rows dropped)."""
+    tables, current = [], []
+    for line in lines + [""]:
+        if line.startswith("|"):
+            current.append(line)
+        elif current:
+            tables.append(current[2:])
+            current = []
+    return tables
+
+
+def hexes(text):
+    return [h.upper() for h in re.findall(r"#[0-9A-Fa-f]{6}\b", text)]
+
+
+def check_docs(path):
+    text = Path(path).read_text(encoding="utf-8")
+    errors = []
+
+    tiles = [t.upper() for t, *_ in REGISTRY.values()]
+    if len(set(tiles)) != len(tiles):
+        errors.append("REGISTRY: two apps share a tile colour")
+
+    tables = body_rows(section(text, "Assigned"))
+    if len(tables) != 2:
+        raise SystemExit(f"{path}: expected two tables under '## Assigned', found {len(tables)}")
+    assigned, measured = tables
+
+    # Assigned table: app, tile, glyph, dot, dark glyph.
+    seen = []
+    for row in assigned:
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        app = cells[0]
+        seen.append(app)
+        if app not in REGISTRY:
+            errors.append(f"Assigned table: '{app}' is not in REGISTRY")
+            continue
+        tile, glyph, dot, dark = REGISTRY[app]
+        # A dot cell without a hex names the colour in words; "bright ember" before "ember".
+        dot_cell = cells[3].lower()
+        dot_doc = hexes(cells[3]) or [EMBER_DARK if "bright ember" in dot_cell else EMBER if "ember" in dot_cell else "?"]
+        for name, cell, want in (("tile", cells[1], tile), ("glyph", cells[2], glyph), ("dark glyph", cells[4], dark)):
+            if hexes(cell) != [want.upper()]:
+                errors.append(f"Assigned table, {app} {name}: doc has {hexes(cell) or cell!r}, REGISTRY has {want}")
+        if dot_doc != [dot.upper()]:
+            errors.append(f"Assigned table, {app} dot: doc has {cells[3]!r}, REGISTRY has {dot}")
+    if seen != list(REGISTRY):
+        errors.append(f"Assigned table apps {seen} differ from REGISTRY {list(REGISTRY)}")
+
+    # Measured table: exactly the generated rows.
+    want_rows = table_rows()
+    if measured != want_rows:
+        errors.append("Measured table differs from `python3 tools/contrast.py`:")
+        errors += [f"  - {r}" for r in measured if r not in want_rows]
+        errors += [f"  + {r}" for r in want_rows if r not in measured]
+
+    # Candidates: not assigned, and the bracketed paper-glyph ratio is current.
+    for line in section(text, "Candidates for the next app"):
+        if not line.startswith("- "):
+            continue
+        colours = hexes(line)
+        if len(colours) != 1:
+            errors.append(f"Candidate line needs exactly one colour: {line!r}")
+            continue
+        colour = colours[0]
+        if colour in tiles:
+            errors.append(f"Candidate {colour} is already an assigned tile")
+        match = re.search(r"`#[0-9A-Fa-f]{6}` \((\d+\.\d) : 1", line)
+        if not match:
+            errors.append(f"Candidate {colour}: write its paper-glyph ratio as `(N.N : 1`")
+            continue
+        actual = f"{ratio(PAPER, colour):.1f}"
+        if match.group(1) != actual:
+            errors.append(f"Candidate {colour}: doc says {match.group(1)} : 1, measured {actual} : 1")
+
+    for e in errors:
+        print(e)
+    if errors:
+        raise SystemExit(1)
+    print("docs/colour-registry.md matches REGISTRY")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
+    if sys.argv[1:] == ["--check"]:
+        check_docs(Path(__file__).resolve().parent.parent / "docs" / "colour-registry.md")
+    elif len(sys.argv) > 1:
         for t in sys.argv[1:]:
             check(t)
     else:

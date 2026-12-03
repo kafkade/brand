@@ -2,7 +2,8 @@
 
 Each kafkade app owns one tile colour. Pick a new app's colour from the candidates
 below, check it with `python3 tools/contrast.py "#RRGGBB"`, then add it here and to
-`REGISTRY` in [`tools/contrast.py`](../tools/contrast.py).
+`REGISTRY` in [`tools/contrast.py`](../tools/contrast.py). CI runs
+`python3 tools/contrast.py --check`, which fails if this page and `REGISTRY` disagree.
 
 ## Assigned
 
