@@ -1,8 +1,8 @@
 # AGENTS.md — guidance for coding agents working on brand
 
 This repository holds the kafkade app system: the family rules, colour registry, fonts,
-and concept history shared by every kafkade app (brega, toku, fond, ldgr, and the next
-one). It is documentation and assets, not an app. This file covers what an agent needs
+and concept history shared by every kafkade app (brega, toku, fond, ldgr, rook, and the
+next one). It is documentation and assets, not an app. This file covers what an agent needs
 that isn't obvious from the files themselves.
 
 ## Layout
@@ -14,19 +14,27 @@ that isn't obvious from the files themselves.
 | `docs/playbook.md` | How to brand a new app, step by step, with pitfalls seen so far |
 | `explorations/<app>/` | Archive of every concept round, numbered in order, each with a `README.md` saying what was kept and why |
 | `fonts/` | Canonical Space Grotesk and IBM Plex `.woff2` files, `fonts.css`, and their OFL licences |
+| `kafkade_brand/` | Shared generator for every app's tile, wordmark, lockups, app icons, banner, and preview; apps install it pinned to a commit (`pyproject.toml`) |
+| `tests/` | Golden test for `kafkade_brand`: builds a fixture app and compares every output's hash with `tests/golden.txt` |
 | `tools/contrast.py` | WCAG contrast checks for the registry and proposed colours; `--check` fails if the registry doc has drifted |
 | `tools/check.py` | CI checks: relative links, SVGs parse, file size cap, font licences |
-| `.github/workflows/ci.yml` | Runs markdownlint and both tools; the aggregate `CI` job is the required check |
+| `.github/workflows/ci.yml` | Runs markdownlint, both tools, and the generator's golden test; the aggregate `CI` job is the required check |
 | `assets/apps/` | Each app's current light icon, **copied** from its repo for the README |
 
 ## Where things live
 
 This repo owns the **family** rules. Each app's own mark lives in its repository:
 
-- **App repos** (`kafkade/brega`, `toku`, `fond`, `ldgr`, …) each keep a `brand/` folder
-  with `brand-guidelines.md`, a `build.py` generator, `preview.html`, and `assets/`.
-  The SVGs and preview are generated: change an app's mark in its `build.py` there,
-  never by editing outputs, and never by drawing it here.
+- **App repos** (`kafkade/brega`, `toku`, `fond`, `ldgr`, `rook`, …) each keep a `brand/` folder
+  with `brand-guidelines.md`, a `build.py`, `preview.html`, and `assets/`. Each
+  `build.py` defines only that app's mark, colours, and copy, and calls `kafkade_brand`
+  from this repo, pinned by commit in the app's `brand/requirements.txt`. The SVGs,
+  preview, and `brand/fonts/` are generated: change an app's mark in its `build.py`
+  there, never by editing outputs, and never by drawing it here.
+- **Changing `kafkade_brand`** changes every app's outputs once its pin moves. Keep the
+  golden test passing; when an output change is intended, regenerate `tests/golden.txt`
+  (`python3 tests/test_generator.py --update`) and say so in the PR. Then move each
+  app's pin in its own PR and review the diff of its generated files.
 - **kafkade/kafkade.com** `brand/` is the parent identity (Flexoki, Space Grotesk, IBM
   Plex, ember red) that this system grows out of.
 - **kafkade/app-sites** holds the app websites.
@@ -82,7 +90,8 @@ assuming they're done.
   prose at about 88 columns to match the existing files. Inline HTML needs a
   `markdownlint-disable-next-line MD033` comment, as in `README.md`.
 - **Links:** relative links within this repo; full GitHub URLs to other kafkade repos.
-- **Python:** standard library only, runnable with plain `python3`.
+- **Python:** standard library only, runnable with plain `python3`, except
+  `kafkade_brand/`, which needs fontTools (pinned in `pyproject.toml`).
 
 ## Validate
 
@@ -92,6 +101,7 @@ The same commands CI runs:
 npx markdownlint-cli2@0.24.2 "**/*.md"
 python3 tools/check.py                    # links, SVGs, file sizes, font licences
 python3 tools/contrast.py --check         # docs/colour-registry.md matches REGISTRY
+pip install . && python3 -m unittest discover tests   # kafkade_brand golden outputs
 ```
 
 Also useful:

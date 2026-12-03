@@ -13,6 +13,7 @@ below, check it with `python3 tools/contrast.py "#RRGGBB"`, then add it here and
 | toku | deep teal `#1C6C66` | paper `#FFFCF0` | ember, inside a paper ring | light teal `#3AA99F` |
 | fond | deep olive `#536907` | paper `#FFFCF0` | ember, inside the paper pan | light olive `#879A39` |
 | ldgr | navy `#163B66` | paper `#FFFCF0` | bright ember `#D14D41`, bare | light blue `#66A0C8` |
+| rook | blue `#205EA6` | paper `#FFFCF0` | ember, inside a paper ring | light blue `#92BFDB` |
 
 Measured with `python3 tools/contrast.py`:
 
@@ -22,6 +23,7 @@ Measured with `python3 tools/contrast.py`:
 | toku | `#1C6C66` | 6.0 : 1 | 1.0 : 1 (dot sits on paper) | 6.0 : 1 |
 | fond | `#536907` | 6.0 : 1 | 1.0 : 1 (dot sits on paper) | 5.5 : 1 |
 | ldgr | `#163B66` | 11.0 : 1 | 2.6 : 1 | 6.1 : 1 |
+| rook | `#205EA6` | 6.4 : 1 | 1.0 : 1 (dot sits on paper) | 8.8 : 1 |
 
 ## Candidates for the next app
 

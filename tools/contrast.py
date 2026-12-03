@@ -17,6 +17,7 @@ REGISTRY = {
     "toku": ("#1C6C66", PAPER, EMBER, "#3AA99F"),
     "fond": ("#536907", PAPER, EMBER, "#879A39"),
     "ldgr": ("#163B66", PAPER, EMBER_DARK, "#66A0C8"),
+    "rook": ("#205EA6", PAPER, EMBER, "#92BFDB"),
 }
 
 

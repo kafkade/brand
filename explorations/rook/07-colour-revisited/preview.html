@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rook, round 7: colour revisited</title>
+<link rel="stylesheet" href="../../../fonts/fonts.css">
+<style>
+:root { --paper: #FFFCF0; --hair: #DAD8CE; --muted: #6F6E69; --ink: #1C1B1A; --ember: #AF3029; }
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font: 400 15px/1.5 "IBM Plex Sans", system-ui, sans-serif; }
+::selection { background: var(--ember); color: var(--paper); }
+header, main { max-width: 1400px; margin: 0 auto; padding: 0 32px; }
+header { padding-top: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--hair); }
+h1 { font: 600 40px/1 "Space Grotesk", sans-serif; letter-spacing: -0.02em; margin: 0 0 10px; }
+header p { margin: 0; max-width: 78ch; color: #403E3C; text-wrap: pretty; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 64px; }
+thead th { font: 500 11px/1.3 "IBM Plex Mono", monospace; color: var(--muted); text-align: left; padding: 16px 12px 10px; border-bottom: 1px solid var(--hair); vertical-align: bottom; }
+tbody th, tbody td { padding: 16px 12px; border-bottom: 1px solid var(--hair); vertical-align: middle; }
+tbody th { text-align: left; font-weight: 400; width: 210px; }
+tbody th b { font: 600 17px/1.15 "Space Grotesk", sans-serif; display: block; }
+tbody th code, small { font: 400 11px/1.4 "IBM Plex Mono", monospace; color: var(--muted); display: block; }
+tbody th small { font-family: "IBM Plex Sans", sans-serif; font-size: 12px; }
+.chip { float: left; width: 14px; height: 40px; border-radius: 4px; margin: 2px 12px 0 0; box-shadow: inset 0 0 0 1px rgb(28 27 26 / .12); }
+.icons, .home { white-space: nowrap; }
+.icons img, .home img { vertical-align: middle; margin-right: 8px; }
+.tiny { display: inline-flex; flex-direction: column; gap: 6px; align-items: center; vertical-align: middle; }
+.num { font: 500 15px/1.2 "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; }
+.low { color: var(--ember); }
+.low::after { content: " ↓"; }
+</style>
+</head>
+<body>
+<header>
+<h1>rook, colour revisited</h1>
+<p>The final mark on twelve tiles; sibling colours are allowed this round. Light icon,
+dark icon, 29 and 16 px, then the home-screen row after brega, toku, fond, and ldgr.
+Contrast is WCAG, as in <code>tools/contrast.py</code>; ↓ misses about 6 : 1.</p>
+</header>
+<main>
+<table>
+<thead><tr><th>Tile</th><th>Light, dark, 29, 16 px</th><th>Beside the siblings</th><th>Glyph<br>on tile</th><th>Dark glyph<br>on night</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="chip" style="background:#4F3685"></span><b>purple 700</b><code>#4F3685</code><small>the current choice</small></th>
+<td class="icons"><img src="purple.svg" width="112" height="112" alt="purple 700, light"><img src="purple-dark.svg" width="112" height="112" alt="purple 700, dark"><span class="tiny"><img src="purple.svg" width="29" height="29" alt=""><img src="purple.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="purple.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>9.3</span></td><td class="num"><span>6.6</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#163B66"></span><b>navy (ldgr's)</b><code>#163B66</code><small>shared with ldgr</small></th>
+<td class="icons"><img src="navy.svg" width="112" height="112" alt="navy (ldgr's), light"><img src="navy-dark.svg" width="112" height="112" alt="navy (ldgr's), dark"><span class="tiny"><img src="navy.svg" width="29" height="29" alt=""><img src="navy.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="navy.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>11.0</span></td><td class="num"><span>6.1</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#1A4F8C"></span><b>blue 700</b><code>#1A4F8C</code><small>a brighter navy, next to ldgr's</small></th>
+<td class="icons"><img src="blue-700.svg" width="112" height="112" alt="blue 700, light"><img src="blue-700-dark.svg" width="112" height="112" alt="blue 700, dark"><span class="tiny"><img src="blue-700.svg" width="29" height="29" alt=""><img src="blue-700.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="blue-700.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>8.0</span></td><td class="num"><span>6.1</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#205EA6"></span><b>blue 600</b><code>#205EA6</code><small>brighter still</small></th>
+<td class="icons"><img src="blue-600.svg" width="112" height="112" alt="blue 600, light"><img src="blue-600-dark.svg" width="112" height="112" alt="blue 600, dark"><span class="tiny"><img src="blue-600.svg" width="29" height="29" alt=""><img src="blue-600.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="blue-600.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>6.4</span></td><td class="num"><span>6.1</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#1C6C66"></span><b>deep teal (toku's)</b><code>#1C6C66</code><small>shared with toku</small></th>
+<td class="icons"><img src="teal.svg" width="112" height="112" alt="deep teal (toku's), light"><img src="teal-dark.svg" width="112" height="112" alt="deep teal (toku's), dark"><span class="tiny"><img src="teal.svg" width="29" height="29" alt=""><img src="teal.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="teal.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>6.0</span></td><td class="num"><span>6.0</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#536907"></span><b>deep olive (fond's)</b><code>#536907</code><small>shared with fond</small></th>
+<td class="icons"><img src="olive.svg" width="112" height="112" alt="deep olive (fond's), light"><img src="olive-dark.svg" width="112" height="112" alt="deep olive (fond's), dark"><span class="tiny"><img src="olive.svg" width="29" height="29" alt=""><img src="olive.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="olive.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>6.0</span></td><td class="num"><span class="low">5.5</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#D0A215"></span><b>signal yellow (brega's)</b><code>#D0A215</code><small>shared with brega; ink glyph</small></th>
+<td class="icons"><img src="yellow.svg" width="112" height="112" alt="signal yellow (brega's), light"><img src="yellow-dark.svg" width="112" height="112" alt="signal yellow (brega's), dark"><span class="tiny"><img src="yellow.svg" width="29" height="29" alt=""><img src="yellow.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="yellow.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>6.3</span></td><td class="num"><span>7.3</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#9D4310"></span><b>deep orange</b><code>#9D4310</code><small>warm, energetic</small></th>
+<td class="icons"><img src="orange.svg" width="112" height="112" alt="deep orange, light"><img src="orange-dark.svg" width="112" height="112" alt="deep orange, dark"><span class="tiny"><img src="orange.svg" width="29" height="29" alt=""><img src="orange.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="orange.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>6.3</span></td><td class="num"><span>6.8</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#71320D"></span><b>rust</b><code>#71320D</code><small>deeper orange</small></th>
+<td class="icons"><img src="rust.svg" width="112" height="112" alt="rust, light"><img src="rust-dark.svg" width="112" height="112" alt="rust, dark"><span class="tiny"><img src="rust.svg" width="29" height="29" alt=""><img src="rust.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="rust.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>9.4</span></td><td class="num"><span>6.8</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#87285E"></span><b>magenta 700</b><code>#87285E</code><small>plum</small></th>
+<td class="icons"><img src="magenta.svg" width="112" height="112" alt="magenta 700, light"><img src="magenta-dark.svg" width="112" height="112" alt="magenta 700, dark"><span class="tiny"><img src="magenta.svg" width="29" height="29" alt=""><img src="magenta.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="magenta.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>8.2</span></td><td class="num"><span>6.4</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#282726"></span><b>ink</b><code>#282726</code><small>black tile; kafkade's own ground</small></th>
+<td class="icons"><img src="ink.svg" width="112" height="112" alt="ink, light"><img src="ink-dark.svg" width="112" height="112" alt="ink, dark"><span class="tiny"><img src="ink.svg" width="29" height="29" alt=""><img src="ink.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="ink.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>14.5</span></td><td class="num"><span>10.8</span></td></tr>
+<tr><th scope="row"><span class="chip" style="background:#FFFCF0"></span><b>paper</b><code>#FFFCF0</code><small>white tile; ink glyph</small></th>
+<td class="icons"><img src="paper.svg" width="112" height="112" alt="paper, light"><img src="paper-dark.svg" width="112" height="112" alt="paper, dark"><span class="tiny"><img src="paper.svg" width="29" height="29" alt=""><img src="paper.svg" width="16" height="16" alt=""></span></td>
+<td class="home"><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><img src="paper.svg" width="60" height="60" alt="rook"></td>
+<td class="num"><span>14.5</span></td><td class="num"><span>16.7</span></td></tr>
+</tbody>
+</table>
+</main>
+</body>
+</html>
