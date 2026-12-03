@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kafkade-brand"
+version = "0.1.0"
+description = "Shared generator for kafkade app brand assets: tile, wordmark, lockups, app icons, banner, preview"
+readme = "kafkade_brand/README.md"
+requires-python = ">=3.10"
+dependencies = ["fonttools[woff]==4.69.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["kafkade_brand"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"fonts" = "kafkade_brand/fonts"

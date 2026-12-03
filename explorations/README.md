@@ -8,5 +8,6 @@ about 95 MB); SVGs are the exact drawings.
 - [toku](toku/README.md): the pilcrow with the inset dot, chosen in round 5 of 5
 - [fond](fond/README.md): the pan with a straight handle, chosen in round 8 of 8
 - [ldgr](ldgr/README.md): the dot and equals sign, chosen in round 3 of 3
+- [rook](rook/README.md): the start-repeat sign on blue, chosen in round 7 of 7
 
 Patterns across these rounds are summarised in the [playbook](../docs/playbook.md).

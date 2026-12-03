@@ -39,12 +39,26 @@ jobs:
       - name: Colour registry matches tools/contrast.py
         run: python3 tools/contrast.py --check
 
+  generator:
+    name: Shared generator
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install kafkade_brand and its pinned fontTools
+        run: pip install .
+      - name: Golden outputs
+        run: python3 -m unittest discover tests
+
   # The only required status check (kafkade/github-infra, repos/brand/main.tf).
   # Keep the job name `CI` stable and list every job above in `needs`.
   ci:
     name: CI
     if: always()
-    needs: [markdownlint, checks]
+    needs: [markdownlint, checks, generator]
     runs-on: ubuntu-latest
     steps:
       - name: Fail if any check failed

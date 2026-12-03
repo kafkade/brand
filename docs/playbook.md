@@ -1,6 +1,6 @@
 # Branding a new kafkade app
 
-The steps and lessons from brega, toku, fond, and ldgr. Every round of those four is
+The steps and lessons from brega, toku, fond, ldgr, and rook. Every round of those five is
 archived in [`explorations/`](../explorations/).
 
 ## 1. Product truth first
@@ -32,6 +32,9 @@ archived in [`explorations/`](../explorations/).
 | Decorative cultural references feel touristy | brega's Latin round |
 | Tilted perspective breaks the perfect-circle dot | fond's tilted pan |
 | Detailed illustrative scenes are too busy for an icon | fond round 6 |
+| Building on the app's initial letter reads as other letters (P, ?, T) | rook round 1 |
+| Dropping the dot's ring in dark and tinted makes the mark look loose; set the dot into the glyph with a cut-out | rook's final build |
+| Hue alone misjudges closeness to a sibling; compare lightness and saturation too | rook round 6 |
 
 ## 4. Refine
 
@@ -41,8 +44,10 @@ archived in [`explorations/`](../explorations/).
 
 ## 5. Build
 
-- Copy an existing app's `brand/` folder, replace the glyph function, colours, and copy
-  in `build.py`, and run it (see the app's "Regenerating" section).
+- Copy an existing app's `brand/build.py` and `requirements.txt`, replace the glyph
+  function, colours, and copy, and run it (see the app's "Regenerating" section). The
+  shared parts (tile, wordmark, lockups, app icons, banner, preview, fonts) come from
+  [`kafkade_brand`](../kafkade_brand/README.md), pinned by commit.
 - Export PNGs: 1024 px light, dark, and tinted app icons (no alpha) and the
   1280 × 640 social banner.
 - Check that two runs of `build.py` produce identical files.
