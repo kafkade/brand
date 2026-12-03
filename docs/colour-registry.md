@@ -1,9 +1,17 @@
 # Colour registry
 
-Each kafkade app owns one tile colour. Pick a new app's colour from the candidates
-below, check it with `python3 tools/contrast.py "#RRGGBB"`, then add it here and to
-`REGISTRY` in [`tools/contrast.py`](../tools/contrast.py). CI runs
-`python3 tools/contrast.py --check`, which fails if this page and `REGISTRY` disagree.
+Each kafkade app owns one tile colour. To give a new app a colour:
+
+1. Shortlist colours from the candidates below; check any other with
+   `python3 tools/contrast.py "#RRGGBB"`.
+2. Once the mark is final, add the chosen colour to `REGISTRY` in
+   [`tools/contrast.py`](../tools/contrast.py), with its glyph, dot, and dark-mode glyph
+   colours, and remove it from `CANDIDATES` if it's listed there.
+3. Add the app to the Assigned table here, then run `python3 tools/contrast.py` and paste
+   both generated tables (measured, and candidates) into this page.
+
+CI runs `python3 tools/contrast.py --check`, which fails if this page and the tool
+disagree. When app guidelines quote contrast figures, use the tool's output.
 
 ## Assigned
 
@@ -27,13 +35,15 @@ Measured with `python3 tools/contrast.py`:
 
 ## Candidates for the next app
 
-Flexoki colours not yet taken. Paper-glyph contrast in brackets; all of them need the dot
-on paper or in a ring (ember on each is under 1.5 : 1).
+Flexoki colours not yet assigned. *Available* means unassigned, not approved: check the
+note. Ember is under 1.5 : 1 on all of them, so the dot needs paper or a ring.
 
-- Purple `#5E409D` (7.6 : 1)
-- Magenta `#A02F6F` (6.5 : 1); close in hue to ember, so the dot loses emphasis
-- Deep orange `#9D4310` (6.3 : 1)
-- Orange `#BC5215` (4.7 : 1, too light for a paper glyph; use an ink glyph or a deeper shade)
+| Colour | Hex | Paper glyph on tile | Ember dot on tile | Status | Note |
+| --- | --- | --- | --- | --- | --- |
+| Purple | `#5E409D` | 7.6 : 1 | 1.2 : 1 | available | Clearest hue gap from ember |
+| Magenta | `#A02F6F` | 6.5 : 1 | 1.0 : 1 | available | Close in hue to ember, so the dot loses emphasis |
+| Deep orange | `#9D4310` | 6.3 : 1 | 1.0 : 1 | available | Close in hue to ember; paper glyph just passes |
+| Orange | `#BC5215` | 4.7 : 1 | 1.3 : 1 | available | Too light for a paper glyph, and ink is 3.1 : 1; use a deeper shade with paper |
 
 ## Shared neutrals
 
@@ -45,3 +55,13 @@ on paper or in a ring (ember on each is under 1.5 : 1).
 | Night | `#1C1B1A` | Dark tiles, wordmark on light backgrounds |
 | Ember | `#AF3029` | The dot on light; kafkade's accent |
 | Ember, dark | `#D14D41` | The dot on dark tiles |
+
+## App guidelines
+
+Each app's guidelines, which take their colours and any contrast figures from here:
+
+- [brega](https://github.com/kafkade/brega/blob/main/brand/brand-guidelines.md)
+- [toku](https://github.com/kafkade/toku/blob/main/brand/brand-guidelines.md)
+- [fond](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md)
+- [ldgr](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md)
+- rook: `brand/brand-guidelines.md` in kafkade/rook, pending its brand PR
