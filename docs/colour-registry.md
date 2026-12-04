@@ -64,4 +64,4 @@ Each app's guidelines, which take their colours and any contrast figures from he
 - [toku](https://github.com/kafkade/toku/blob/main/brand/brand-guidelines.md)
 - [fond](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md)
 - [ldgr](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md)
-- rook: `brand/brand-guidelines.md` in kafkade/rook, pending its brand PR
+- [rook](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md)
