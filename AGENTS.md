@@ -1,7 +1,7 @@
 # AGENTS.md — guidance for coding agents working on brand
 
 This repository holds the kafkade app system: the family rules, colour registry, fonts,
-and concept history shared by every kafkade app (brega, toku, fond, ldgr, rook, and the
+and concept history shared by every kafkade app (brega, toku, fond, ldgr, rook, kento, and the
 next one). It is documentation and assets, not an app. This file covers what an agent needs
 that isn't obvious from the files themselves.
 
@@ -25,7 +25,7 @@ that isn't obvious from the files themselves.
 
 This repo owns the **family** rules. Each app's own mark lives in its repository:
 
-- **App repos** (`kafkade/brega`, `toku`, `fond`, `ldgr`, `rook`, …) each keep a `brand/` folder
+- **App repos** (`kafkade/brega`, `toku`, `fond`, `ldgr`, `rook`, `pergamon` for kento, …) each keep a `brand/` folder
   with `brand-guidelines.md`, a `build.py`, `preview.html`, and `assets/`. Each
   `build.py` defines only that app's mark, colours, and copy, and calls `kafkade_brand`
   from this repo, pinned by commit in the app's `brand/requirements.txt`. The SVGs,

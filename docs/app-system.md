@@ -1,6 +1,6 @@
 # The kafkade app system
 
-The rules every kafkade app follows, so brega, toku, fond, ldgr, rook, and the next app
+The rules every kafkade app follows, so brega, toku, fond, ldgr, rook, kento, and the next app
 look like one family. Each app's own `brand/brand-guidelines.md` adds its mark and colour on
 top of these rules.
 
@@ -15,7 +15,7 @@ and one colour per app.
 ## Names
 
 - **All lowercase, everywhere:** the wordmark, the app's display name, docs, and prose
-  (**brega**, **toku**, **fond**, **ldgr**, **rook**), including at the start of a sentence, unless
+  (**brega**, **toku**, **fond**, **ldgr**, **rook**, **kento**), including at the start of a sentence, unless
   an app's guidelines state otherwise.
 - The endorsement line is **by kafkade**, set in IBM Plex Mono.
 
@@ -31,6 +31,7 @@ the mark rather than sitting on it as decoration.
 | fond | the fond at the centre of the pan |
 | ldgr | the entry before the equals sign: the books balance |
 | rook | the latest attempt, done, below the open earlier one in a start-repeat sign |
+| kento | the second ball of a closing quotation mark: the passage you keep |
 
 - **Colour:** ember `#AF3029` on light grounds, bright ember `#D14D41` on dark ones.
 - **Contrast rule:** ember is almost as light as mid-tone tiles (about 1 : 1 on teal and
@@ -55,6 +56,10 @@ the mark rather than sitting on it as decoration.
 
 - **One colour per app**, from the [colour registry](colour-registry.md). The colour is
   the tile; the glyph is paper or ink on it.
+- **One neutral tile at most.** kento's tile is sumi, the shared ink `#282726`: the only
+  neutral in the family, chosen by its owner over the remaining unassigned hues. Its dark
+  appearance (night) is close to it, so dark differs mainly by the softer glyph. A second
+  neutral app would blur the family; pick a hue instead.
 - **Glyph contrast about 6 : 1 or more**, so the icons look equally strong side by
   side.
 - **Dark appearance:** night tile `#1C1B1A`, the glyph in the app's light colour, the
@@ -103,3 +108,4 @@ Each app keeps a `brand/` folder with the same shape:
 | fond | a pan from above with the dot inset at its centre, on deep olive | [kafkade/fond `brand/`](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md) |
 | ldgr | ember dot, then an equals sign, on navy | [kafkade/ldgr `brand/`](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md) |
 | rook | a bar, then an open ring above the dot (the start-repeat sign), on blue | [kafkade/rook `brand/`](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md) |
+| kento | a closing quotation mark whose second ball holds the dot, on sumi | [kafkade/pergamon `brand/`](https://github.com/kafkade/pergamon/blob/main/brand/brand-guidelines.md) |

@@ -1,6 +1,6 @@
 # Branding a new kafkade app
 
-The steps and lessons from brega, toku, fond, ldgr, and rook. Every round of those five is
+The steps and lessons from brega, toku, fond, ldgr, rook, and kento. Every round of those six is
 archived in [`explorations/`](../explorations/).
 
 ## 1. Product truth first
@@ -35,6 +35,8 @@ archived in [`explorations/`](../explorations/).
 | Building on the app's initial letter reads as other letters (P, ?, T) | rook round 1 |
 | Dropping the dot's ring in dark and tinted makes the mark look loose; set the dot into the glyph with a cut-out | rook's final build |
 | Hue alone misjudges closeness to a sibling; compare lightness and saturation too | rook round 6 |
+| A mark that needs its meaning explained (a printer's registration corner) doesn't land; reach for what the product does | kento round 1 |
+| A stroke that starts inside a ringed ball covers the dot and fills the cut-out; mask it to the ring's outside | kento round 3 |
 
 ## 4. Refine
 

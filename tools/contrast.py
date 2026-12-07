@@ -18,6 +18,7 @@ REGISTRY = {
     "fond": ("#536907", PAPER, EMBER, "#879A39"),
     "ldgr": ("#163B66", PAPER, EMBER_DARK, "#66A0C8"),
     "rook": ("#205EA6", PAPER, EMBER, "#92BFDB"),
+    "kento": (INK, PAPER, EMBER_DARK, "#B7B5AC"),
 }
 
 # Flexoki colours not yet assigned: name, hex, note. Available means unassigned, not
