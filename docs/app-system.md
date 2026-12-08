@@ -2,15 +2,26 @@
 
 The rules every kafkade app follows, so brega, toku, fond, ldgr, rook, kento, cork, and the next app
 look like one family. Each app's own `brand/brand-guidelines.md` adds its mark and colour on
-top of these rules.
+top of these rules. To brand a new app, follow the [playbook](playbook.md).
 
 ## Where it comes from
 
-The app system grows out of the kafkade identity on
-[kafkade.com](https://kafkade.com) (source: kafkade/kafkade.com `brand/`): the
-[Flexoki](https://stephango.com/flexoki) palette, Space Grotesk and IBM Plex, lowercase
-names, and ember red as the one accent. The apps add the ember dot, the rounded tile,
-and one colour per app.
+The app system grew out of the kafkade identity in kafkade.com's
+[brand guidelines](https://github.com/kafkade/kafkade.com/blob/main/brand/brand-guidelines.md),
+which link back here. The two are related but separate: kafkade.com is the personal
+brand, and its beetle seal is kafkade's own mark, never part of an app mark. Apps are
+endorsed in text, **by kafkade**.
+
+- **Taken from kafkade.com:** the [Flexoki](https://stephango.com/flexoki) palette
+  (paper `#FFFCF0`, and the dark surface `#1C1B1A` that became the night tile), ember `#AF3029` as the one accent with `#D14D41`
+  on dark, Space Grotesk and IBM Plex, and lowercase names.
+- **Added by the apps:** the ember dot, the rounded tile, and one colour per app.
+
+The apps took these from the site's first design. The site's interface has since moved
+to two styles with their own type and accents (kafkade.com's
+[`DESIGN.md`](https://github.com/kafkade/kafkade.com/blob/main/DESIGN.md)); the app
+system keeps Space Grotesk, IBM Plex, and `#D14D41`. A change to the site's design
+doesn't change the apps.
 
 ## Names
 
