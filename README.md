@@ -4,7 +4,7 @@ The kafkade app system: the rules, colours, fonts, and history shared by every k
 app.
 
 <!-- markdownlint-disable-next-line MD033 -->
-<p><img src="assets/apps/brega-icon-light.svg" width="72" alt="brega"> <img src="assets/apps/toku-icon-light.svg" width="72" alt="toku"> <img src="assets/apps/fond-icon-light.svg" width="72" alt="fond"> <img src="assets/apps/ldgr-icon-light.svg" width="72" alt="ldgr"> <img src="assets/apps/rook-icon-light.svg" width="72" alt="rook"> <img src="assets/apps/kento-icon-light.svg" width="72" alt="kento"></p>
+<p><img src="assets/apps/brega-icon-light.svg" width="72" alt="brega"> <img src="assets/apps/toku-icon-light.svg" width="72" alt="toku"> <img src="assets/apps/fond-icon-light.svg" width="72" alt="fond"> <img src="assets/apps/ldgr-icon-light.svg" width="72" alt="ldgr"> <img src="assets/apps/rook-icon-light.svg" width="72" alt="rook"> <img src="assets/apps/kento-icon-light.svg" width="72" alt="kento"> <img src="assets/apps/cork-icon-light.svg" width="72" alt="cork"></p>
 
 | App | What it is | Brand |
 | --- | --- | --- |
@@ -13,7 +13,8 @@ app.
 | **fond** | Recipes and cooking | [guidelines](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md) |
 | **ldgr** | Zero-knowledge personal finance | [guidelines](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md) |
 | **rook** | A training journal | [guidelines](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md) |
-| **kento** | A private reading system: feeds, saved pages, highlights | [guidelines](https://github.com/kafkade/pergamon/blob/main/brand/brand-guidelines.md) |
+| **kento** | A private reading system: feeds, saved pages, highlights | [guidelines](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md) |
+| **cork** | A calm distraction blocker and focus timer | [guidelines](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md) |
 
 ## What's here
 

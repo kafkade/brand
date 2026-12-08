@@ -1,7 +1,7 @@
 # kento · icon explorations
 
 Every concept explored before choosing kento's mark, in order. The chosen mark lives in
-`kafkade/pergamon` `brand/` (the repository keeps its old name until its rename).
+`kafkade/kento` `brand/`.
 
 kento is a private, local-first reading system for iPhone and Mac: feeds, saved pages,
 bookmarks, and highlights in one library, with highlights coming back for spaced review.
@@ -105,7 +105,7 @@ Owner's verdict on round 3: 05 quote on sumi, once the tail no longer covers the
 
 ## Chosen: the closing quotation mark on sumi
 
-05 quote, built through `kafkade_brand` in `kafkade/pergamon` `brand/` (`build.py`): two
+05 quote, built through `kafkade_brand` in `kafkade/kento` `brand/` (`build.py`): two
 balls of radius 156, 56 apart; the second holds the bright ember dot in a 36-unit ring with a
 20-unit cut-out; its tail is masked to the ring's outside. Sumi `#282726` is the family's
 first neutral tile (paper glyph 14.5 : 1, bright ember 3.4 : 1, light-grey dark glyph
