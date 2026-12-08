@@ -9,7 +9,9 @@ archived in [`explorations/`](../explorations/).
   commitments (lowercase name, the family rules in [app-system.md](app-system.md)).
 - Confirm what the mark should carry (the name's meaning, the product's core idea, or
   neither) before drawing anything. For fond, not settling this cost five rounds.
-- Shortlist colours from the [registry](colour-registry.md)'s candidates.
+- Shortlist colours from the [registry](colour-registry.md)'s candidates before any
+  concepts. Draw on a neutral tile, but try the strongest options on the shortlisted
+  colours before locking the shape; the final choice comes in step 4.
 
 ## 2. Concept round
 
@@ -67,6 +69,11 @@ archived in [`explorations/`](../explorations/).
 - **App repo:** issues for the app icon and accent colour, display name, and
   onboarding; README lockup; social preview uploaded in repository settings (no API).
 - **kafkade/app-sites:** a milestone and issues for the app's site.
+- **kafkade/kafkade.com:** add the app's tile colour to the "kafkade apps" table in
+  `brand/brand-guidelines.md`. When the app joins **Now building** in
+  `src/data/projects.ts`, set its `tile` (darkened if white text fails AA) and
+  `icon: '/apps/<app>.svg'`, and copy `brand/assets/<app>-icon-light.svg` to
+  `public/apps/<app>.svg`.
 - **kafkade/github-infra:** the app's labels, and `homepage_url` once the site is live.
   A new repository created by OpenTofu needs apply, then
   `scripts/bootstrap.sh --repo <name>` (GitHub pre-creates default labels), then apply

@@ -31,7 +31,9 @@ app.
 
 Each app keeps its own `brand/` folder (mark, generator, assets) in its repository. The
 websites live in [kafkade/app-sites](https://github.com/kafkade/app-sites). This
-repository's settings are managed in kafkade/github-infra (`repos/brand/`).
+repository's settings are managed in kafkade/github-infra (`repos/brand/`). The system
+grew out of the kafkade identity in kafkade.com's
+[brand guidelines](https://github.com/kafkade/kafkade.com/blob/main/brand/brand-guidelines.md).
 
 ## Licensing
 

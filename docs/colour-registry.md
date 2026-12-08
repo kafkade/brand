@@ -10,6 +10,12 @@ Each kafkade app owns one tile colour. To give a new app a colour:
 3. Add the app to the Assigned table here, then run `python3 tools/contrast.py` and paste
    both generated tables (measured, and candidates) into this page.
 
+4. Update the copy of the Assigned colours in kafkade.com's
+   [brand guidelines](https://github.com/kafkade/kafkade.com/blob/main/brand/brand-guidelines.md)
+   ("kafkade apps"), or open an issue there. If the app is in **Now building** on the
+   site, also update its `tile` in `src/data/projects.ts` and recheck white text for AA.
+   Do this for any change to an assigned colour, not only a new app.
+
 CI runs `python3 tools/contrast.py --check`, which fails if this page and the tool
 disagree. When app guidelines quote contrast figures, use the tool's output.
 

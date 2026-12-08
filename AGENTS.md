@@ -35,8 +35,11 @@ This repo owns the **family** rules. Each app's own mark lives in its repository
   golden test passing; when an output change is intended, regenerate `tests/golden.txt`
   (`python3 tests/test_generator.py --update`) and say so in the PR. Then move each
   app's pin in its own PR and review the diff of its generated files.
-- **kafkade/kafkade.com** `brand/` is the parent identity (Flexoki, Space Grotesk, IBM
-  Plex, ember red) that this system grows out of.
+- **kafkade/kafkade.com** `brand/brand-guidelines.md` is the parent identity this
+  system grew out of (Flexoki, Space Grotesk, IBM Plex, ember red); it links back here
+  and keeps a copy of the assigned tile colours. The site's own design (`DESIGN.md`) has
+  since diverged; that doesn't change the apps. For apps under **Now building** on the
+  site, `public/apps/<app>.svg` is a copy of the app's light icon.
 - **kafkade/app-sites** holds the app websites.
 - **kafkade/github-infra** (`repos/brand/`) manages this repo's settings and labels.
 
@@ -51,6 +54,8 @@ When an app's icon changes, refresh its copy in `assets/apps/` so the README mat
    in `tools/contrast.py` must stay in sync. When assigning a colour, add it to
    `REGISTRY`, remove it from `CANDIDATES` if listed, add the app to the Assigned table,
    rerun the tool, and paste both generated tables into the registry. Never reuse another app's tile colour.
+   Any change to an assigned colour also updates the copy in kafkade.com's brand
+   guidelines (or flags it there).
 3. **Measured, not estimated.** Contrast figures in `docs/colour-registry.md` come
    from `python3 tools/contrast.py`, and `python3 tools/contrast.py --check` (run in CI)
    fails if its Assigned table, measured table, or candidates table disagree with
