@@ -10,5 +10,6 @@ about 95 MB); SVGs are the exact drawings.
 - [ldgr](ldgr/README.md): the dot and equals sign, chosen in round 3 of 3
 - [rook](rook/README.md): the start-repeat sign on blue, chosen in round 7 of 7
 - [kento](kento/README.md): the closing quotation mark on sumi, chosen in round 3 of 3
+- [cork](cork/README.md): the interrupted scroll on stone, chosen in round 4 of 4
 
 Patterns across these rounds are summarised in the [playbook](../docs/playbook.md).

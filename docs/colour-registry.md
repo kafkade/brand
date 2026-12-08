@@ -22,7 +22,8 @@ disagree. When app guidelines quote contrast figures, use the tool's output.
 | fond | deep olive `#536907` | paper `#FFFCF0` | ember, inside the paper pan | light olive `#879A39` |
 | ldgr | navy `#163B66` | paper `#FFFCF0` | bright ember `#D14D41`, bare | light blue `#66A0C8` |
 | rook | blue `#205EA6` | paper `#FFFCF0` | ember, inside a paper ring | light blue `#92BFDB` |
-| kento | sumi `#282726` (neutral) | paper `#FFFCF0` | bright ember `#D14D41`, inside a paper ring | light grey `#B7B5AC` |
+| kento | sumi `#282726` (dark neutral) | paper `#FFFCF0` | bright ember `#D14D41`, inside a paper ring | light grey `#B7B5AC` |
+| cork | stone `#B7B5AC` (light neutral) | ink `#282726` | ember `#AF3029`, bare | light stone `#CECDC3` |
 
 Measured with `python3 tools/contrast.py`:
 
@@ -34,6 +35,7 @@ Measured with `python3 tools/contrast.py`:
 | ldgr | `#163B66` | 11.0 : 1 | 2.6 : 1 | 6.1 : 1 |
 | rook | `#205EA6` | 6.4 : 1 | 1.0 : 1 (dot sits on paper) | 8.8 : 1 |
 | kento | `#282726` | 14.5 : 1 | 3.4 : 1 | 8.4 : 1 |
+| cork | `#B7B5AC` | 7.3 : 1 | 3.1 : 1 | 10.8 : 1 |
 
 ## Candidates for the next app
 
@@ -53,7 +55,7 @@ note. Ember is under 1.5 : 1 on all of them, so the dot needs paper or a ring.
 | --- | --- | --- |
 | Paper | `#FFFCF0` | Glyphs on colour, light backgrounds, wordmark on dark |
 | Paper 2 | `#F2F0E5` | Secondary light surface |
-| Ink | `#282726` | Glyph on light tiles (brega); kento's tile (sumi) |
+| Ink | `#282726` | Glyph on light tiles (brega, cork); kento's tile (sumi) |
 | Night | `#1C1B1A` | Dark tiles, wordmark on light backgrounds |
 | Ember | `#AF3029` | The dot on light; kafkade's accent |
 | Ember, dark | `#D14D41` | The dot on dark tiles |
@@ -67,4 +69,5 @@ Each app's guidelines, which take their colours and any contrast figures from he
 - [fond](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md)
 - [ldgr](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md)
 - [rook](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md)
-- [kento](https://github.com/kafkade/pergamon/blob/main/brand/brand-guidelines.md)
+- [kento](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md)
+- [cork](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md)

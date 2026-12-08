@@ -1,6 +1,6 @@
 # Branding a new kafkade app
 
-The steps and lessons from brega, toku, fond, ldgr, rook, and kento. Every round of those six is
+The steps and lessons from brega, toku, fond, ldgr, rook, kento, and cork. Every round of those seven is
 archived in [`explorations/`](../explorations/).
 
 ## 1. Product truth first
@@ -37,6 +37,10 @@ archived in [`explorations/`](../explorations/).
 | Hue alone misjudges closeness to a sibling; compare lightness and saturation too | rook round 6 |
 | A mark that needs its meaning explained (a printer's registration corner) doesn't land; reach for what the product does | kento round 1 |
 | A stroke that starts inside a ringed ball covers the dot and fills the cut-out; mask it to the ring's outside | kento round 3 |
+| A bottle neck or a doorway with the dot inside reads as a figure (a head and shoulders) | cork rounds 1–2 |
+| A diagonal stroke through a dot reads as a "no" sign; a dot at a stroke's end reads as a magnifying glass | cork rounds 2–3 |
+| A neutral tile beside sumi reads as kento's twin; measure the pair, not each tile | cork round 4 |
+| A painted tile-coloured disc fakes a cut-out and breaks on glass and tinted; cut the stroke itself | cork's final build |
 
 ## 4. Refine
 
