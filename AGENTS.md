@@ -1,7 +1,7 @@
 # AGENTS.md — guidance for coding agents working on brand
 
 This repository holds the kafkade app system: the family rules, colour registry, fonts,
-and concept history shared by every kafkade app (brega, toku, fond, ldgr, rook, kento, cork, and the
+and concept history shared by every kafkade app (brega, toku, fond, ldgr, rook, kento, cork, kora, and the
 next one). It is documentation and assets, not an app. This file covers what an agent needs
 that isn't obvious from the files themselves.
 

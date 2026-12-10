@@ -1,6 +1,6 @@
 # The kafkade app system
 
-The rules every kafkade app follows, so brega, toku, fond, ldgr, rook, kento, cork, and the next app
+The rules every kafkade app follows, so brega, toku, fond, ldgr, rook, kento, cork, kora, and the next app
 look like one family. Each app's own `brand/brand-guidelines.md` adds its mark and colour on
 top of these rules. To brand a new app, follow the [playbook](playbook.md).
 
@@ -26,7 +26,7 @@ doesn't change the apps.
 ## Names
 
 - **All lowercase, everywhere:** the wordmark, the app's display name, docs, and prose
-  (**brega**, **toku**, **fond**, **ldgr**, **rook**, **kento**, **cork**), including at the start of a sentence, unless
+  (**brega**, **toku**, **fond**, **ldgr**, **rook**, **kento**, **cork**, **kora**), including at the start of a sentence, unless
   an app's guidelines state otherwise.
 - The endorsement line is **by kafkade**, set in IBM Plex Mono.
 
@@ -44,6 +44,7 @@ the mark rather than sitting on it as decoration.
 | rook | the latest attempt, done, below the open earlier one in a start-repeat sign |
 | kento | the second ball of a closing quotation mark: the passage you keep |
 | cork | standing in the feed's scroll, holding it still |
+| kora | the voice held within a listening fold |
 
 - **Colour:** ember `#AF3029` on light grounds, bright ember `#D14D41` on dark ones.
 - **Contrast rule:** ember is almost as light as mid-tone tiles (about 1 : 1 on teal and
@@ -125,3 +126,4 @@ Each app keeps a `brand/` folder with the same shape:
 | rook | a bar, then an open ring above the dot (the start-repeat sign), on blue | [kafkade/rook `brand/`](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md) |
 | kento | a closing quotation mark whose second ball holds the dot, on sumi | [kafkade/kento `brand/`](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md) |
 | cork | a vertical line interrupted by the dot (the scroll, held), on stone | [kafkade/cork `brand/`](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md) |
+| kora | a listening curve opening into a fold around the voice, on burnt umber | [kafkade/kora `brand/`](https://github.com/kafkade/kora/blob/main/brand/brand-guidelines.md) |

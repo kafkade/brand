@@ -1,0 +1,21 @@
+{
+  "kind": "Direction-sketch crops; not shipping masters",
+  "source": "../03-voice-and-character/concepts.jpg",
+  "source_sha256": "f2ee1eb4b7a39feff5b7c46ff8cd4a789b2562c3f5ca92f494c38e50750c3d5d",
+  "generation_record": "../03-voice-and-character/provenance.json",
+  "export": "SVG viewport crop via rsvg-convert, then macOS sips JPEG formatOptions 82",
+  "dimensions": "512 by 512 / no resize",
+  "crops": {
+    "a-reserve.jpg": {
+      "top": 0,
+      "left": 0,
+      "sha256": "12c6739092df561925cee0e5abff45fa2bb50bffd5999def8422d86c8a5dd0d9"
+    },
+    "c-source.jpg": {
+      "top": 0,
+      "left": 1024,
+      "sha256": "d1f93248c2be732a5426dc0f1be57533bec78248ffda04e4b7516652b39ad5dd"
+    }
+  },
+  "vector": "Hand-redrawn in build.py; no raster embedded in the SVGs"
+}

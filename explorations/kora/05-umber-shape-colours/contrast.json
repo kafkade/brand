@@ -1,0 +1,33 @@
+{
+  "tile": "#63281A",
+  "ember": "#AF3029",
+  "geometry_source": "../04-c-refinement/build.py",
+  "geometry_source_sha256": "d17cb81f5d6620299958a3935996f855261704ee6f096422ebaef9eedc274549",
+  "studies": [
+    {
+      "name": "Paper / control",
+      "shape": "#FFFCF0",
+      "shape_on_tile": 11.05,
+      "ember_against_shape": 6.23
+    },
+    {
+      "name": "Parchment",
+      "shape": "#E6C896",
+      "shape_on_tile": 7.07,
+      "ember_against_shape": 3.99
+    },
+    {
+      "name": "Pale sage",
+      "shape": "#C5D6AF",
+      "shape_on_tile": 7.36,
+      "ember_against_shape": 4.15
+    },
+    {
+      "name": "Mist blue",
+      "shape": "#A9CCD7",
+      "shape_on_tile": 6.66,
+      "ember_against_shape": 3.75
+    }
+  ],
+  "note": "The ember has transparent clearance; ratios do not prove perceptual separation."
+}
