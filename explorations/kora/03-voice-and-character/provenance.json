@@ -1,0 +1,61 @@
+{
+  "kind": "Unapproved raster direction sketches, not production logos",
+  "generator": "image_generation",
+  "model": "Not reported by the tool",
+  "image_id": "sha256:7a8801ed3bed719a739f587b9e05cec2d30b1258dd132182a7f2635d21a1488a",
+  "source_png_sha256": "7a8801ed3bed719a739f587b9e05cec2d30b1258dd132182a7f2635d21a1488a",
+  "prompt": "prompt.txt",
+  "prompt_sha256": "e2f574a180dbec801e563f9e2a0843215e281056626ec7928a45e9259e5bf034",
+  "export": {
+    "file": "concepts.jpg",
+    "sha256": "f2ee1eb4b7a39feff5b7c46ff8cd4a789b2562c3f5ca92f494c38e50750c3d5d",
+    "width": 1536,
+    "height": 1024,
+    "tool": "macOS sips",
+    "format": "jpeg",
+    "formatOptions": 82,
+    "resized": false
+  },
+  "references": [
+    {
+      "file": "pocket-casts.jpg",
+      "source": "https://apps.apple.com/us/app/pocket-casts-podcast-player/id414834813",
+      "sha256": "301dfbd5050bbef7a1b7c986282a5b32409646ac6f59a862568804c584b3d41d"
+    },
+    {
+      "file": "apple-podcasts.jpg",
+      "source": "https://apps.apple.com/us/app/apple-podcasts/id525463029",
+      "sha256": "21bfe30a47028d0c1bc6467d9b614f768932265f5b4ddc0005b488a2b9fea255"
+    },
+    {
+      "file": "hark.jpg",
+      "source": "https://apps.apple.com/us/app/hark-audio/id1540109137",
+      "sha256": "37ea665f02454afba5922f70f98f6af73c7aa96e9a5018074b396c966fd9b661"
+    },
+    {
+      "file": "nintendo-switch.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_logo.svg",
+      "sha256": "670f4933b095086574046c71419339725c60d25a22bad0d5c8c3ca897c1c6374"
+    },
+    {
+      "file": "tonies.jpg",
+      "source": "https://apps.apple.com/us/app/tonies/id1504496868",
+      "sha256": "68b121f4d4d522ce679d24a280d7f54d6aa2b3947300072b79bb5858bbd3e6fe"
+    },
+    {
+      "file": "claude.jpg",
+      "source": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
+      "sha256": "a56ec72d7980ef308c120e50aa07eee51e440092b5fcc261992bca08b57b8857"
+    }
+  ],
+  "family": {
+    "source": "../../../assets/apps/",
+    "revision": "b6abefffdbbda2a628f4c9b8d84f710347283b00",
+    "input_sha256": "67936e272dd830fc5a8e5c72ff004e202ee7ac4e220ad5545d3cbde915734ec4"
+  },
+  "limitations": [
+    "Generated shading and proportions are provisional.",
+    "B and D need ember contrast correction.",
+    "No exact SVG, small-size, dark or tinted validation is claimed."
+  ]
+}

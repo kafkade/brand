@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>kora / voice and character</title>
+  <style>
+    @font-face{font-family:Space;font-weight:300 700;src:url(../../../fonts/space-grotesk-latin.woff2)}
+    @font-face{font-family:Plex;src:url(../../../fonts/ibm-plex-sans-latin.woff2)}
+    @font-face{font-family:Mono;src:url(../../../fonts/ibm-plex-mono-400-latin.woff2)}
+    *{box-sizing:border-box}body{max-width:1536px;margin:32px auto;padding:0 24px;
+      background:#FFFCF0;color:#1C1B1A;font-family:Plex,sans-serif;line-height:1.55}
+    h1{font:600 clamp(2.5rem,5vw,4rem) Space,sans-serif;letter-spacing:-.02em;margin:0}
+    .wordmark{display:flex;align-items:baseline;gap:24px}.endorsement{font-family:Mono,monospace}
+    p{max-width:75ch}a{color:inherit;text-underline-offset:.2em}
+    a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #AF3029;outline-offset:4px}
+    ::selection{background:#E6C6C1}.sheet{display:block;width:100%;height:auto;margin:24px 0}
+    .family{display:flex;gap:24px 40px;flex-wrap:wrap;margin:32px 0}
+    figure{margin:0}figure img{display:block}figcaption{font:12px Mono,monospace;margin-top:8px}
+    footer{margin:32px 0;font-size:.925rem}nav{display:flex;gap:12px 24px;flex-wrap:wrap}
+    @media(max-width:600px){body{padding:0 16px}.wordmark{gap:20px}.endorsement{font-size:.875rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wordmark"><h1>kora</h1><span class="endorsement">by kafkade</span></div>
+    <p>Round 3: voice and character. Visual direction sketches, not production logos.</p>
+    <a href="concepts.jpg">Open the full-size sheet to zoom</a>
+  </header>
+  <main>
+    <a href="concepts.jpg"><img class="sheet" src="concepts.jpg" width="1536" height="1024"
+      alt="Six kora direction sketches labelled A through F: a listening ear, a voice gesture,
+      a turning fold, flowing abstraction, an organic three-lobed form and a human figure"></a>
+    <p>These are deliberately early sketches. Exact geometry, flat colour, ember contrast
+      and small-size legibility still need a vector pass after a direction is chosen.</p>
+    <p>The existing family, for context:</p>
+    <div class="family" aria-label="Existing kafkade app icons">
+      <figure><img src="../../../assets/apps/brega-icon-light.svg" width="60" height="60" alt="brega"><figcaption>brega</figcaption></figure>
+      <figure><img src="../../../assets/apps/toku-icon-light.svg" width="60" height="60" alt="toku"><figcaption>toku</figcaption></figure>
+      <figure><img src="../../../assets/apps/fond-icon-light.svg" width="60" height="60" alt="fond"><figcaption>fond</figcaption></figure>
+      <figure><img src="../../../assets/apps/ldgr-icon-light.svg" width="60" height="60" alt="ldgr"><figcaption>ldgr</figcaption></figure>
+      <figure><img src="../../../assets/apps/rook-icon-light.svg" width="60" height="60" alt="rook"><figcaption>rook</figcaption></figure>
+      <figure><img src="../../../assets/apps/kento-icon-light.svg" width="60" height="60" alt="kento"><figcaption>kento</figcaption></figure>
+      <figure><img src="../../../assets/apps/cork-icon-light.svg" width="60" height="60" alt="cork"><figcaption>cork</figcaption></figure>
+    </div>
+  </main>
+  <footer>
+    <p>No mark or colour is approved. B and D need better ember separation;
+      all six require further work before they can satisfy the family rules.</p>
+    <nav aria-label="Exploration history"><a href="../02-new-directions/preview.html">Rejected round 2</a>
+      <a href="../01-listening/preview.html">Rejected round 1</a><a href="README.md">Notes and provenance</a></nav>
+  </footer>
+</body>
+</html>

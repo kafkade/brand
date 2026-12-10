@@ -4,7 +4,7 @@ The kafkade app system: the rules, colours, fonts, and history shared by every k
 app.
 
 <!-- markdownlint-disable-next-line MD033 -->
-<p><img src="assets/apps/brega-icon-light.svg" width="72" alt="brega"> <img src="assets/apps/toku-icon-light.svg" width="72" alt="toku"> <img src="assets/apps/fond-icon-light.svg" width="72" alt="fond"> <img src="assets/apps/ldgr-icon-light.svg" width="72" alt="ldgr"> <img src="assets/apps/rook-icon-light.svg" width="72" alt="rook"> <img src="assets/apps/kento-icon-light.svg" width="72" alt="kento"> <img src="assets/apps/cork-icon-light.svg" width="72" alt="cork"></p>
+<p><img src="assets/apps/brega-icon-light.svg" width="72" alt="brega"> <img src="assets/apps/toku-icon-light.svg" width="72" alt="toku"> <img src="assets/apps/fond-icon-light.svg" width="72" alt="fond"> <img src="assets/apps/ldgr-icon-light.svg" width="72" alt="ldgr"> <img src="assets/apps/rook-icon-light.svg" width="72" alt="rook"> <img src="assets/apps/kento-icon-light.svg" width="72" alt="kento"> <img src="assets/apps/cork-icon-light.svg" width="72" alt="cork"> <img src="assets/apps/kora-icon-light.svg" width="72" alt="kora"></p>
 
 | App | What it is | Brand |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ app.
 | **rook** | A training journal | [guidelines](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md) |
 | **kento** | A private reading system: feeds, saved pages, highlights | [guidelines](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md) |
 | **cork** | A calm distraction blocker and focus timer | [guidelines](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md) |
+| **kora** | A listener-owned podcast app for iPhone and Mac, in development | [guidelines](https://github.com/kafkade/kora/blob/main/brand/brand-guidelines.md) |
 
 ## What's here
 

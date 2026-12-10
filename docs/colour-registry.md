@@ -30,6 +30,7 @@ disagree. When app guidelines quote contrast figures, use the tool's output.
 | rook | blue `#205EA6` | paper `#FFFCF0` | ember, inside a paper ring | light blue `#92BFDB` |
 | kento | sumi `#282726` (dark neutral) | paper `#FFFCF0` | bright ember `#D14D41`, inside a paper ring | light grey `#B7B5AC` |
 | cork | stone `#B7B5AC` (light neutral) | ink `#282726` | ember `#AF3029`, bare | light stone `#CECDC3` |
+| kora | burnt umber `#63281A` (custom) | paper `#FFFCF0` | ember, inside the paper fold | light umber `#DBAA91` |
 
 Measured with `python3 tools/contrast.py`:
 
@@ -42,6 +43,9 @@ Measured with `python3 tools/contrast.py`:
 | rook | `#205EA6` | 6.4 : 1 | 1.0 : 1 (dot sits on paper) | 8.8 : 1 |
 | kento | `#282726` | 14.5 : 1 | 3.4 : 1 | 8.4 : 1 |
 | cork | `#B7B5AC` | 7.3 : 1 | 3.1 : 1 | 10.8 : 1 |
+| kora | `#63281A` | 11.1 : 1 | 1.8 : 1 (dot sits on paper) | 8.3 : 1 |
+
+kora's burnt umber is an approved custom colour, not an exact Flexoki swatch.
 
 ## Candidates for the next app
 
@@ -77,3 +81,4 @@ Each app's guidelines, which take their colours and any contrast figures from he
 - [rook](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md)
 - [kento](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md)
 - [cork](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md)
+- [kora](https://github.com/kafkade/kora/blob/main/brand/brand-guidelines.md)
