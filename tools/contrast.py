@@ -14,13 +14,13 @@ PAPER, EMBER, EMBER_DARK, NIGHT, INK = "#FFFCF0", "#AF3029", "#D14D41", "#1C1B1A
 # app: (tile, glyph on tile, dot colour on tile, dark-mode glyph on night)
 REGISTRY = {
     "brega": ("#D0A215", INK, EMBER, "#D0A215"),
-    "toku": ("#1C6C66", PAPER, EMBER, "#3AA99F"),
+    "toku": ("#40200D", PAPER, EMBER, "#E0B98A"),
     "fond": ("#536907", PAPER, EMBER, "#879A39"),
     "ldgr": ("#163B66", PAPER, EMBER_DARK, "#66A0C8"),
     "rook": ("#205EA6", PAPER, EMBER, "#92BFDB"),
     "kento": (INK, PAPER, EMBER_DARK, "#B7B5AC"),
     "cork": ("#B7B5AC", INK, EMBER, "#CECDC3"),
-    "kora": ("#63281A", PAPER, EMBER, "#DBAA91"),
+    "kora": ("#1C6C66", PAPER, EMBER, "#3AA99F"),
 }
 
 # Flexoki colours not yet assigned: name, hex, note. Available means unassigned, not
@@ -29,8 +29,8 @@ REGISTRY = {
 CANDIDATES = [
     ("Purple", "#5E409D", "Clearest hue gap from ember"),
     ("Magenta", "#A02F6F", "Close in hue to ember, so the dot loses emphasis"),
-    ("Deep orange", "#9D4310", "Close in hue to ember; paper glyph just passes"),
-    ("Orange", "#BC5215", "Too light for a paper glyph, and ink is {ink} : 1; use a deeper shade with paper"),
+    ("Deep orange", "#9D4310", "Close in hue to ember and to toku's havana; paper glyph just passes"),
+    ("Orange", "#BC5215", "Too light for a paper glyph, and ink is {ink} : 1; toku's dark-mode fill, so it would sit next to toku"),
 ]
 CANDIDATE_HEADER = [
     "| Colour | Hex | Paper glyph on tile | Ember dot on tile | Status | Note |",

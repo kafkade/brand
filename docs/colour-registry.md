@@ -24,28 +24,29 @@ disagree. When app guidelines quote contrast figures, use the tool's output.
 | App | Tile | Glyph | Dot | Dark-mode glyph (on night `#1C1B1A`) |
 | --- | --- | --- | --- | --- |
 | brega | signal yellow `#D0A215` | ink `#282726` | ember `#AF3029` | signal yellow `#D0A215` |
-| toku | deep teal `#1C6C66` | paper `#FFFCF0` | ember, inside a paper ring | light teal `#3AA99F` |
+| toku | havana `#40200D` | paper `#FFFCF0` | ember, inside a paper ring | light saddle `#E0B98A` |
 | fond | deep olive `#536907` | paper `#FFFCF0` | ember, inside the paper pan | light olive `#879A39` |
 | ldgr | navy `#163B66` | paper `#FFFCF0` | bright ember `#D14D41`, bare | light blue `#66A0C8` |
 | rook | blue `#205EA6` | paper `#FFFCF0` | ember, inside a paper ring | light blue `#92BFDB` |
 | kento | sumi `#282726` (dark neutral) | paper `#FFFCF0` | bright ember `#D14D41`, inside a paper ring | light grey `#B7B5AC` |
 | cork | stone `#B7B5AC` (light neutral) | ink `#282726` | ember `#AF3029`, bare | light stone `#CECDC3` |
-| kora | burnt umber `#63281A` (custom) | paper `#FFFCF0` | ember, inside the paper fold | light umber `#DBAA91` |
+| kora | deep teal `#1C6C66` | paper `#FFFCF0` | ember, inside the paper fold | light teal `#3AA99F` |
 
 Measured with `python3 tools/contrast.py`:
 
 | App | Tile | Glyph on tile | Dot on tile | Dark glyph on night |
 | --- | --- | --- | --- | --- |
 | brega | `#D0A215` | 6.3 : 1 | 2.7 : 1 | 7.3 : 1 |
-| toku | `#1C6C66` | 6.0 : 1 | 1.0 : 1 (dot sits on paper) | 6.0 : 1 |
+| toku | `#40200D` | 14.3 : 1 | 2.3 : 1 (dot sits on paper) | 9.4 : 1 |
 | fond | `#536907` | 6.0 : 1 | 1.0 : 1 (dot sits on paper) | 5.5 : 1 |
 | ldgr | `#163B66` | 11.0 : 1 | 2.6 : 1 | 6.1 : 1 |
 | rook | `#205EA6` | 6.4 : 1 | 1.0 : 1 (dot sits on paper) | 8.8 : 1 |
 | kento | `#282726` | 14.5 : 1 | 3.4 : 1 | 8.4 : 1 |
 | cork | `#B7B5AC` | 7.3 : 1 | 3.1 : 1 | 10.8 : 1 |
-| kora | `#63281A` | 11.1 : 1 | 1.8 : 1 (dot sits on paper) | 8.3 : 1 |
+| kora | `#1C6C66` | 6.0 : 1 | 1.0 : 1 (dot sits on paper) | 6.0 : 1 |
 
-kora's burnt umber is an approved custom colour, not an exact Flexoki swatch.
+toku's havana is Flexoki orange-900; its dark-mode glyph, light saddle, is a custom tint. kora took
+toku's former deep teal on 2026-12-16, so its earlier burnt umber `#63281A` would not sit beside havana.
 
 ## Candidates for the next app
 
@@ -56,8 +57,8 @@ note. Ember is under 1.5 : 1 on all of them, so the dot needs paper or a ring.
 | --- | --- | --- | --- | --- | --- |
 | Purple | `#5E409D` | 7.6 : 1 | 1.2 : 1 | available | Clearest hue gap from ember |
 | Magenta | `#A02F6F` | 6.5 : 1 | 1.0 : 1 | available | Close in hue to ember, so the dot loses emphasis |
-| Deep orange | `#9D4310` | 6.3 : 1 | 1.0 : 1 | available | Close in hue to ember; paper glyph just passes |
-| Orange | `#BC5215` | 4.7 : 1 | 1.3 : 1 | available | Too light for a paper glyph, and ink is 3.1 : 1; use a deeper shade with paper |
+| Deep orange | `#9D4310` | 6.3 : 1 | 1.0 : 1 | available | Close in hue to ember and to toku's havana; paper glyph just passes |
+| Orange | `#BC5215` | 4.7 : 1 | 1.3 : 1 | available | Too light for a paper glyph, and ink is 3.1 : 1; toku's dark-mode fill, so it would sit next to toku |
 
 ## Shared neutrals
 
