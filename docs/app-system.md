@@ -120,10 +120,10 @@ Each app keeps a `brand/` folder with the same shape:
 | App | Mark | Guidelines |
 | --- | --- | --- |
 | brega | ember dot, then an arrow, on signal yellow | [kafkade/brega `brand/`](https://github.com/kafkade/brega/blob/main/brand/brand-guidelines.md) |
-| toku | a pilcrow with the dot inset in its bowl, on deep teal | [kafkade/toku `brand/`](https://github.com/kafkade/toku/blob/main/brand/brand-guidelines.md) |
+| toku | a pilcrow with the dot inset in its bowl, on havana | [kafkade/toku `brand/`](https://github.com/kafkade/toku/blob/main/brand/brand-guidelines.md) |
 | fond | a pan from above with the dot inset at its centre, on deep olive | [kafkade/fond `brand/`](https://github.com/kafkade/fond/blob/main/brand/brand-guidelines.md) |
 | ldgr | ember dot, then an equals sign, on navy | [kafkade/ldgr `brand/`](https://github.com/kafkade/ldgr/blob/main/brand/brand-guidelines.md) |
 | rook | a bar, then an open ring above the dot (the start-repeat sign), on blue | [kafkade/rook `brand/`](https://github.com/kafkade/rook/blob/main/brand/brand-guidelines.md) |
 | kento | a closing quotation mark whose second ball holds the dot, on sumi | [kafkade/kento `brand/`](https://github.com/kafkade/kento/blob/main/brand/brand-guidelines.md) |
 | cork | a vertical line interrupted by the dot (the scroll, held), on stone | [kafkade/cork `brand/`](https://github.com/kafkade/cork/blob/main/brand/brand-guidelines.md) |
-| kora | a listening curve opening into a fold around the voice, on burnt umber | [kafkade/kora `brand/`](https://github.com/kafkade/kora/blob/main/brand/brand-guidelines.md) |
+| kora | a listening curve opening into a fold around the voice, on deep teal | [kafkade/kora `brand/`](https://github.com/kafkade/kora/blob/main/brand/brand-guidelines.md) |
